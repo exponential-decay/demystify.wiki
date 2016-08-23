@@ -14,7 +14,4 @@
 
 |   6   |   REPORT_TOOL   |   Analysis Tool  |   GER   |   CZ   |
 
-| 21 | SUMMARY_DESC_ID_PUID_COUNT | The total discrete file format signature identifiers in the accession/extract are "
-                                 "used to help identify its diversity/complexity. PUID is an acronym for PRONOM Unique "
-                                 "Identifier. PRONOM is a web-based technical registry to support digital preservation "
-                                 "services, developed by The National Archives of the United Kingdom. | ABC | ABC |
+| 21 | SUMMARY_DESC_ID_PUID_COUNT | ABC | ABC | ABC |
