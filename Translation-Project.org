@@ -1,0 +1,20 @@
+
+|   STRING ID   |   VARIABLE NAME   |   ENGLISH TRANSLATION   |   GERMAN TRANSLATION   |   CZECH TRANSLATION   |
+|---+---+---+---+---|
+
+|   1   |   REPORT_TITLE_DR   |   DROID Analysis Results  |   GER   |   CZ   |
+
+|   2   |   REPORT_TITLE_SF   |   Siegfried Analysis Results  |   GER   |   CZ   |
+
+|   3   |   REPORT_SUMMARY   |   Summary Statistics  |   GER   |   CZ   |
+
+|   4   |   REPORT_VERSION   |   Analysis Version  |   GER   |   CZ   |
+
+|   5   |   REPORT_FILE   |   Analysis File  |   GER   |   CZ   |
+
+|   6   |   REPORT_TOOL   |   Analysis Tool  |   GER   |   CZ   |
+
+| 21 | SUMMARY_DESC_ID_PUID_COUNT | The total discrete file format signature identifiers in the accession/extract are "
+                                 "used to help identify its diversity/complexity. PUID is an acronym for PRONOM Unique "
+                                 "Identifier. PRONOM is a web-based technical registry to support digital preservation "
+                                 "services, developed by The National Archives of the United Kingdom. | ABC | ABC |
